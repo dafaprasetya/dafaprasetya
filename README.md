@@ -34,16 +34,13 @@
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7AA2F7&center=true&vCenter=true&width=435&lines=Fullstack+Engineer;Accounting+%26+IS+Student;DevOps+Enthusiast;Network+Engineer" alt="Typing SVG" />
   </a>
 </p>
+
 ---
 
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=dafaprasetya&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
-&nbsp;<div align="center">
-  [![Last.fm](https://novatorem.vercel.app/api/orchestrator?background_type=blur_dark&border_color=ffffff")](https://novatorem.vercel.app/redirect)
-</div>
 
 <p align="center">
   <img src="https://readme-jokes.vercel.app/api?theme=tokyonight" alt="Jokes" />
