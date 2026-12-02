@@ -16,7 +16,7 @@
 </p>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,python,js,laravel,nodejs,flutter,html,css,linux,docker,cloudflare,ae,ps,pr,ai&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=php,golang,rust,python,js,laravel,nodejs,flutter,html,css,linux,docker,cloudflare,ae,ps,pr,ai&theme=dark" />
   </a>
 </p>
 
