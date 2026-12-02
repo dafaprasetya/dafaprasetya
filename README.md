@@ -29,7 +29,11 @@
     <img src="https://skillicons.dev/icons?i=css,linux,docker,cloudflare,ae,ps,pr,ai&theme=dark" />
   </a>
 </p>
-
+<p align="center">
+  <a href="https://github.com/dafaprasetya">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7AA2F7&center=true&vCenter=true&width=435&lines=Fullstack+Engineer;Accounting+%26+IS+Student;DevOps+Enthusiast;Network+Engineer" alt="Typing SVG" />
+  </a>
+</p>
 ---
 
 
@@ -44,11 +48,7 @@
 <p align="center">
   <img src="https://readme-jokes.vercel.app/api?theme=tokyonight" alt="Jokes" />
 </p>
-<p align="center">
-  <a href="https://github.com/dafaprasetya">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=7AA2F7&center=true&vCenter=true&width=435&lines=Fullstack+Engineer;Accounting+%26+IS+Student;DevOps+Enthusiast;Network+Engineer" alt="Typing SVG" />
-  </a>
-</p>
+
 ---
 
 ### Get In Touch
