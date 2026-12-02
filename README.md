@@ -1,4 +1,9 @@
 # Hi there, I'm Prstya! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dafaprasetya/dafaprasetya/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dafaprasetya/dafaprasetya/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dafaprasetya/dafaprasetya/output/github-contribution-grid-snake.svg">
+</picture>
 
 <p align="center">
   <img src="https://media.giphy.com/media/EETZoyWldXgJ2/giphy.gif" width="300" alt="Naruto GIF">
@@ -17,20 +22,6 @@
 
 ---
 
-## Widget Bagus
-
----
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dafaprasetya/dafaprasetya/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dafaprasetya/dafaprasetya/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dafaprasetya/dafaprasetya/output/github-contribution-grid-snake.svg">
-</picture>
-
-<p align="center">
-  <a href="https://github.com/dafaprasetya">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=dafaprasetya&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub Dafa" />
-  </a>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=dafaprasetya&theme=tokyonight&hide_border=true" alt="GitHub streak" />
