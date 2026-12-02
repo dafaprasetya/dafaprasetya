@@ -16,16 +16,22 @@
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,golang,rust,python&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=php&theme=dark" />
   </a>
+</p>
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,laravel,nodejs,flutter,html,css&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=golang,rust,python&theme=dark" />
   </a>
+</p>
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,docker,cloudflare&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=js,laravel,nodejs,flutter,html&theme=dark" />
   </a>
+</p>
+<p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ae,ps,pr,ai&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=css,linux,docker,cloudflare,ae,ps,pr,ai&theme=dark" />
   </a>
 </p>
 
